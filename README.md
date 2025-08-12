@@ -1,4 +1,4 @@
-# 👨‍💻 DevOps Engineer | 7 Years Experience | Multi-Cloud & Automation Specialist
+# 👨‍💻 Cloud & DevOps Engineer | 7 Years Experience | Multi-Cloud & Automation Specialist
 
 Welcome to my GitHub! I'm a passionate DevOps Engineer with 7 years of experience in building scalable, secure, and automated infrastructure across AWS, Azure, and GCP. I specialize in cloud-native architecture, CI/CD pipelines, infrastructure as code, and container orchestration.
 
